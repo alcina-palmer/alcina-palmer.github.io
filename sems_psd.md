@@ -1,4 +1,4 @@
-# SEMS
+# SEMS single scan
 Single SEMS plots from ALCINA
 
 ## Particle size distribution for each scan
