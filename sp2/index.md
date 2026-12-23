@@ -1,5 +1,5 @@
 ---
-title: SP2 status
+title: SP2
 nav_order: 4
 has_children: true
 has_toc: false
