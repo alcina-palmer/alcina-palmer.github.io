@@ -1,7 +1,7 @@
 ---
 title: SP2 status
 parent: SP2
-nav_order: 1
+nav_order: 5
 has_children: true
 child_nav_order: desc
 has_toc: false

@@ -1,4 +1,7 @@
-# Weather condition 
+---
+title: Weather condition
+nav_order: 7
+---
 
 Flagged records marked with "#" were excluded. Possibly due to icing.
 

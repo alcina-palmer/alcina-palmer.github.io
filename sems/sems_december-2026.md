@@ -1,7 +1,7 @@
 ---
 title: December 2026
 parent: SEMS
-nav_order: 2
+nav_order: 3
 ---
 
 ## SEMS December 2026

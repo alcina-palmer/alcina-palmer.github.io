@@ -1,4 +1,7 @@
-# Filter flow
+---
+title: Filter flow
+nav_order: 6
+---
 
 Filter inlet and excess condition. Solid lines denote 1-minute average, grey lines denote raw readings. Flag for data is on.
 

@@ -1,4 +1,7 @@
-# ALCINA
+---
+title: ALCINA
+nav_order: 1
+---
 
 <div style="display: flex; align-items: center; gap: 20px;">
   <p style="font-size: 20px; font-family: Arial, sans-serif;font-weight: bold; font-style: italic;">

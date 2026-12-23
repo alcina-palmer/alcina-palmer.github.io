@@ -1,7 +1,7 @@
 ---
 title: Normalized size distribution
 parent: SEMS
-nav_order: 1
+nav_order: 3
 ---
 
 ![SEMS November](../plots/sems_261117_261129.png)
