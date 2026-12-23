@@ -1,6 +1,6 @@
 ---
 title: November 2026
-parent: SP2 status
+parent: SP2 number concentration
 grand_parent: SP2
 nav_order: 202611
 ---

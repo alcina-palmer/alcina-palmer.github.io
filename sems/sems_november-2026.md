@@ -5,7 +5,7 @@ nav_order: 3
 ---
 
 ## SEMS November 2026
-#### Particle size distribution for each scan, title for each panel denotes the scanning start time.
+Particle size distribution for each scan, title for each panel denotes the scanning start time.
 
 <div style="max-width: 900px;">
   <div style="display: flex; align-items: center; gap: 10px;">
