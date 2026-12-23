@@ -1,0 +1,44 @@
+{%- assign want = include.month | remove: "-" -%}
+{%- assign dates = "" | split: "" -%}
+{%- for f in site.static_files -%}
+{%- if f.path contains include.folder and f.basename contains include.prefix -%}
+{%- assign d = f.basename | remove: include.prefix -%}
+{%- assign full = d -%}
+{%- if d.size == 6 -%}{%- assign full = "20" | append: d -%}{%- endif -%}
+{%- assign ym = full | slice: 0, 6 -%}
+{%- if ym == want -%}{%- assign dates = dates | push: d -%}{%- endif -%}
+{%- endif -%}
+{%- endfor -%}
+{%- assign dates = dates | sort -%}
+<div style="max-width: 1000px;">
+  <div style="display: flex; align-items: center; gap: 10px;">
+    <button id="prev">◀</button>
+    <input type="range" id="slider" min="0" value="0" style="flex: 1; accent-color: #5b3fd9;">
+    <button id="next">▶</button>
+    <span id="label" style="min-width: 100px; text-align: right;"></span>
+  </div>
+  <img id="plot" src="" alt="plot" style="max-width: 100%; max-height: 75vh; width: auto; display: block; margin: 10px auto 0;">
+</div>
+<script>
+const dates = {{ dates | jsonify }};
+const folder = "{{ include.folder | relative_url }}";
+const prefix = "{{ include.prefix }}";
+const slider = document.getElementById("slider");
+const img = document.getElementById("plot");
+const label = document.getElementById("label");
+slider.max = Math.max(0, dates.length - 1);
+function show(i) {
+  if (!dates.length) { label.textContent = "No figures yet"; img.style.display = "none"; return; }
+  i = Math.max(0, Math.min(dates.length - 1, i));
+  const d = dates[i];
+  const full = d.length === 6 ? "20" + d : d;
+  slider.value = i;
+  img.src = folder + prefix + d + ".png";
+  img.alt = prefix + d;
+  label.textContent = full.slice(0,4) + "-" + full.slice(4,6) + "-" + full.slice(6,8);
+}
+slider.addEventListener("input", () => show(+slider.value));
+document.getElementById("prev").onclick = () => show(+slider.value - 1);
+document.getElementById("next").onclick = () => show(+slider.value + 1);
+show(dates.length - 1);
+</script>
